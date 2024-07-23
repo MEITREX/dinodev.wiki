@@ -34,7 +34,7 @@ The backend uses gradle to use dependent code from other repositories. To update
 2. Create a new release on GitHub
 3. Update the version in the `build.gradle` file of the dependent repository
 
-This has to be done for all dependent repositories, even transitive ones. This mean that when having a new version of `meitrex_common`, the version in `meitre_common_test` and ALL dinodev backend repositories have to be updated.
+This has to be done for all dependent repositories, even transitive ones. This unfortunately means that when having a new version of `meitrex_common`, the version in `meitre_common_test` and ALL dinodev backend repositories have to be updated.
 
 When in a longer development phase, it is recommended to use the main branch of the dependent repositories in the `build.gradle` file. This can be done by using the following code snippet:
 
