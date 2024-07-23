@@ -13,9 +13,8 @@ The following graph schematically shows the dependencies between the repositorie
 
 ```mermaid
 graph TD
-    A[dinodev_frontend] --> B[dinodev_backend]
-    C[dinodev] --> A
-    C --> B
+    C[dinodev] --> A[dinodev_frontend]
+    C --> B[dinodev_backend]
     D --> E[dinodev_gamification_engine]
     B --> F[dinodev_gropius_adapter]
     B --> G[dinodev_github_adapter]
