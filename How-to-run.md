@@ -25,9 +25,9 @@ docker network create scrum-game-network
 Add the Gropius frontend, public-api, and login-service to the network:
 
 ```bash
-docker network connect scrum-game-network <groipus-frontend-container>
-docker network connect scrum-game-network <groipus-public-api-container>
-docker network connect scrum-game-network <groipus-login-service-container>
+docker network connect scrum-game-network <gropius-frontend-container>
+docker network connect scrum-game-network <gropius-public-api-container>
+docker network connect scrum-game-network <gropius-login-service-container>
 ```
 
 ## Setup and run the DinoDev backend
