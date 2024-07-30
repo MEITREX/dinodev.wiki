@@ -9,22 +9,21 @@ Overall, the following requirements are necessary for the issue template[^1]:
 [^1]: MUST, SHOULD, and MAY are used as defined in RFC 2119 (https://tools.ietf.org/html/rfc2119)
 
 - The Gropius project SHOULD only use one issue template.
-  \dinodev only supports one issue template per project.
-  Issues of additional issue templates will not work correctly in \dinodev in the current implementation.
-  Future versions of \dinodev might support multiple issue templates.
+  DinoDev only supports one issue template per project.
+  Issues of additional issue templates will not work correctly in DinoDev in the current implementation.
+  Future versions of DinoDev might support multiple issue templates.
 - The issue template MUST include a custom field for the estimation in T-shirt sizes.
   The custom field MUST be of type *enum* and have the values *XS*, *S*, *M*, *L*, and *XL*.
   Additionally, it MUST be nullable.
   The name of the field SHOULD be "Estimated effort."
   While the name of the field is irrelevant to the current implementation, we
   recommend this name for a potential future implementation that automatically sets up
-  \dinodev projects from Gropius projects.
+  DinoDev projects from Gropius projects.
 
 - The issue template MUST include a custom field for the sprint.
   The custom field MUST be of type *int* and must be nullable.
   The name of the field SHOULD be "Sprint," for the same reasons as above.
-- The issue template SHOULD contain at least one state that represents each of the following state types
-  (see also [subsec:connection-to-an-issue-management-system]):
+- The issue template SHOULD contain at least one state that represents each of the following state types:
     - *Product Backlog*: Same semantics as in SCRUM, issues that are not yet planned.
     - *Sprint Backlog*: Issues that are planned for the current sprint.
     - *In Progress*: Issues that are currently being worked on.
@@ -32,9 +31,9 @@ Overall, the following requirements are necessary for the issue template[^1]:
     - *Done (completely)*: Issues that are completed in previous sprints.
 
   The corresponding states SHOULD be named equally to the state types.
-  Omitting one of these states will likely result in broken functionality in \dinodev.
+  Omitting one of these states will likely result in broken functionality in DinoDev.
   The template MAY contain additional states, e.g., "In Review."
-  An appropriate state type for any additional state must be defined in the \dinodev project configuration.
+  An appropriate state type for any additional state must be defined in the DinoDev project configuration.
 - The issue template MUST contain three issue priorities, representing *Low*, *Medium*, and *High*.
   It MAY contain additional priorities, but these will be mapped to one of the three priorities.
 - The issue template MAY contain additional custom fields and any number of issue types.
