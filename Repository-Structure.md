@@ -1,7 +1,7 @@
 DinoDev is separated into multiple repositories:
 1. [dinodev_frontend](https://github.com/MEITREX/dinodev_frontend) contains the frontend code of DinoDev
 2. [dinodev_backend](https://github.com/MEITREX/dinodev_backend) contains the backend server
-3. [dinodev](https://github.com/MEITREX/dinodev) (this repository) serves as wrapper for the backend and frontend. It is used for running them together and also contains documentation
+3. [dinodev](https://github.com/MEITREX/dinodev) (this repository) serves as wrapper for the backend and frontend. It also contains documentation
 4. [dinodev_common](https://github.com/MEITREX/dinodev_common) contains common code for the DinoDev repositories, mostly the interfaces for the adapters.
 5. [dinodev_gamification_engine](https://github.com/MEITREX/dinodev_gamification_engine) contains the gamification engine, which is responsible for executing game rules on incoming events
 6. [dinodev_gropius_adapter](https://github.com/MEITREX/dinodev_gropius_adapter) contains the adapter for the Gropius API.
