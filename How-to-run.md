@@ -6,6 +6,7 @@ A Gropius instance is required to run DinoDev.
 Follow the instructions to set up Gropius in the [Gropius repository](https://github.com/ccims/gropius).
 DinoDev was tested with Gropius on commit `5c04358251e7140e37a0cf78bce0c43c96f59581`.
 While DinoDev should work with newer versions of Gropius, it is not guaranteed.
+For testing and development, the testing instance of Gropius is recommended to use.
 
 > ⚠️ Use a JWT secret with at least 256 bits. Too be sure, use 100 characters.
 
